@@ -1,0 +1,4 @@
+not-player: <red>Only players can use this command</red>
+unknown-item: <red>Unknown item {item}</red>
+no-shop: <red>No shop found for {item}</red>
+error-lookup: <red>An error occurred while finding the shop for {item}, please contact an admin</red>

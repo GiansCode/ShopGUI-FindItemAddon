@@ -1,0 +1,12 @@
+name: ShopGUIPlusFindShopItem
+version: '1.0-SNAPSHOT'
+main: me.bristermitten.findshopitem.FindShopItem
+api-version: '1.21'
+softdepend:
+  - Essentials
+depend: [ ShopGUIPlus ]
+commands:
+  findshopitem:
+    description: Find the shop for an item
+    usage: /findshopitem <item>
+    aliases: [ fsi ]
